@@ -9,5 +9,9 @@
 }
 
 ::-webkit-scrollbar {
-	display: hidden !important;
+	display: none !important; /* Changed from 'hidden' to 'none' */
+}
+
+* {
+    scrollbar-width: none; /* Hides scrollbar in Firefox */
 }
